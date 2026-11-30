@@ -889,5 +889,30 @@
    "tax-tt-2104913",
    "tax-tt-2104911"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "법제처 법령해석",
+  "kind": "qa",
+  "added": 1,
+  "detectedAt": "2026-11-30T04:25:11.549Z",
+  "ids": [
+   "tax-expc-344349"
+  ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세 판례",
+  "kind": "case",
+  "added": 4,
+  "detectedAt": "2026-11-30T04:25:11.549Z",
+  "ids": [
+   "tax-prec-626057",
+   "tax-prec-626067",
+   "tax-prec-626061",
+   "tax-prec-626069"
+  ]
  }
 ]
