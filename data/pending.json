@@ -940,5 +940,18 @@
    "tax-tt-2105025",
    "tax-tt-2105027"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세심판원 결정",
+  "kind": "case",
+  "added": 3,
+  "detectedAt": "2026-12-02T18:23:17.259Z",
+  "ids": [
+   "tax-tt-2105045",
+   "tax-tt-2105117",
+   "tax-tt-2105115"
+  ]
  }
 ]
