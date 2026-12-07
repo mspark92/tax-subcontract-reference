@@ -1022,5 +1022,53 @@
    "tax-tt-2105243",
    "tax-tt-2105245"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "법제처 법령해석",
+  "kind": "qa",
+  "added": 1,
+  "detectedAt": "2026-12-07T04:25:22.073Z",
+  "ids": [
+   "tax-expc-344447"
+  ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세심판원 결정",
+  "kind": "case",
+  "added": 9,
+  "detectedAt": "2026-12-07T04:25:22.073Z",
+  "ids": [
+   "tax-tt-2105157",
+   "tax-tt-2105155",
+   "tax-tt-2105159",
+   "tax-tt-2105307",
+   "tax-tt-2105305",
+   "tax-tt-2105309",
+   "tax-tt-2105321",
+   "tax-tt-2105311",
+   "tax-tt-2105313"
+  ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세 판례",
+  "kind": "case",
+  "added": 8,
+  "detectedAt": "2026-12-07T04:25:22.073Z",
+  "ids": [
+   "tax-prec-626005",
+   "tax-prec-626155",
+   "tax-prec-626197",
+   "tax-prec-626177",
+   "tax-prec-626201",
+   "tax-prec-626141",
+   "tax-prec-625995",
+   "tax-prec-626163"
+  ]
  }
 ]
