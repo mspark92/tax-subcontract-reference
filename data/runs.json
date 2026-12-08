@@ -1,5 +1,128 @@
 [
  {
+  "id": "0747d978-3b1b-4070-bdb4-463d0fe7d686",
+  "domain": "subcon",
+  "startedAt": "2026-12-08T08:26:26.958Z",
+  "completedAt": "2026-12-08T08:26:40.695Z",
+  "status": "success",
+  "results": [
+   {
+    "source": "하도급법 법령(국가법령정보센터)",
+    "status": "success",
+    "checked": 13,
+    "added": 0,
+    "updated": 4,
+    "note": "확인 실패 4건: 대·중소기업 상생협력 촉진에 관한 법률 시행령: Cannot read properties of undefined (reading 'filter') / 정보통신공사업법: Cannot read properties of undefined (reading 'filter') / 하도급거래 공정화에 관한 법률 시행령: Cannot read properties of undefined (reading 'filter') / 대·중소기업 상생협력 촉진에 관한 법률: Cannot read properties of undefined (reading 'filter')"
+   },
+   {
+    "source": "하도급법 고시·지침·통칙(행정규칙)",
+    "status": "success",
+    "checked": 21,
+    "added": 0,
+    "updated": 0,
+    "note": "미확인 2건: 수급사업자: 검색 결과 없음 / 기술자료: 검색 결과 없음"
+   },
+   {
+    "source": "하도급법 법제처 법령해석",
+    "status": "success",
+    "checked": 70,
+    "added": 0,
+    "updated": 0,
+    "note": "최신순 70건 확인"
+   },
+   {
+    "source": "하도급법 국토교통부 법령해석",
+    "status": "success",
+    "checked": 38,
+    "added": 0,
+    "updated": 0,
+    "note": "최신순 38건 확인"
+   },
+   {
+    "source": "하도급법 공정거래위원회 의결",
+    "status": "success",
+    "checked": 305,
+    "added": 0,
+    "updated": 0,
+    "note": "최신순 305건 확인"
+   },
+   {
+    "source": "하도급법 하도급 판례",
+    "status": "success",
+    "checked": 33,
+    "added": 0,
+    "updated": 0,
+    "note": "최신순 33건 확인"
+   }
+  ]
+ },
+ {
+  "id": "aea97a16-946e-42b0-960f-3d5317b2c92e",
+  "domain": "tax",
+  "startedAt": "2026-12-08T08:25:52.643Z",
+  "completedAt": "2026-12-08T08:26:26.925Z",
+  "status": "partial",
+  "results": [
+   {
+    "source": "세법 법령(국가법령정보센터)",
+    "status": "success",
+    "checked": 56,
+    "added": 0,
+    "updated": 8,
+    "note": "확인 실패 8건: 소득세법 시행령: Cannot read properties of undefined (reading 'filter') / 법인세법 시행령: Cannot read properties of undefined (reading 'filter') / 종합부동산세법 시행령: Cannot read properties of undefined (reading 'filter') / 개별소비세법 시행령: Cannot read properties of undefined (reading 'filter')"
+   },
+   {
+    "source": "세법 고시·지침·통칙(행정규칙)",
+    "status": "error",
+    "checked": 27,
+    "added": 0,
+    "updated": 1,
+    "note": "미확인 2건: 기본통칙: 검색 결과 없음 / 사무처리규정: Cannot read properties of undefined (reading 'filter')",
+    "error": "기본통칙: 검색 결과 없음"
+   },
+   {
+    "source": "세법 법제처 법령해석",
+    "status": "success",
+    "checked": 123,
+    "added": 0,
+    "updated": 0,
+    "note": "최신순 123건 확인"
+   },
+   {
+    "source": "세법 국세청 질의회신",
+    "status": "success",
+    "checked": 600,
+    "added": 0,
+    "updated": 0,
+    "note": "최신순 600건 확인 · 본문은 API 미제공(목록·원문 링크만)"
+   },
+   {
+    "source": "세법 기획재정부 법령해석",
+    "status": "success",
+    "checked": 300,
+    "added": 0,
+    "updated": 0,
+    "note": "최신순 300건 확인 · 본문은 API 미제공(목록·원문 링크만)"
+   },
+   {
+    "source": "세법 조세심판원 결정",
+    "status": "success",
+    "checked": 600,
+    "added": 13,
+    "updated": 0,
+    "note": "최신순 600건 확인"
+   },
+   {
+    "source": "세법 조세 판례",
+    "status": "success",
+    "checked": 392,
+    "added": 0,
+    "updated": 0,
+    "note": "최신순 392건 확인"
+   }
+  ]
+ },
+ {
   "id": "62e132f2-6e56-4b09-a42e-f6475061fa34",
   "domain": "subcon",
   "startedAt": "2026-12-07T04:25:57.255Z",
