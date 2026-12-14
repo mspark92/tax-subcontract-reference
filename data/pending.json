@@ -1177,5 +1177,26 @@
   "ids": [
    "subcon-ftc-19535"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세 판례",
+  "kind": "case",
+  "added": 11,
+  "detectedAt": "2026-12-14T10:55:22.644Z",
+  "ids": [
+   "tax-prec-629967",
+   "tax-prec-630107",
+   "tax-prec-630055",
+   "tax-prec-630109",
+   "tax-prec-630115",
+   "tax-prec-630141",
+   "tax-prec-629993",
+   "tax-prec-629939",
+   "tax-prec-630127",
+   "tax-prec-630129",
+   "tax-prec-630015"
+  ]
  }
 ]
