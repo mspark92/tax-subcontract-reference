@@ -1198,5 +1198,28 @@
    "tax-prec-630129",
    "tax-prec-630015"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세심판원 결정",
+  "kind": "case",
+  "added": 13,
+  "detectedAt": "2026-12-15T16:55:05.053Z",
+  "ids": [
+   "tax-tt-2105545",
+   "tax-tt-2105541",
+   "tax-tt-2105543",
+   "tax-tt-2105555",
+   "tax-tt-2105553",
+   "tax-tt-2105549",
+   "tax-tt-2105551",
+   "tax-tt-2105547",
+   "tax-tt-2105559",
+   "tax-tt-2105557",
+   "tax-tt-2105493",
+   "tax-tt-2105495",
+   "tax-tt-2105561"
+  ]
  }
 ]
