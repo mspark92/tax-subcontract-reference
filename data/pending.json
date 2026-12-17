@@ -1261,5 +1261,16 @@
    "tax-tt-2105505",
    "tax-tt-2105503"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "subcon",
+  "source": "공정거래위원회 의결",
+  "kind": "case",
+  "added": 1,
+  "detectedAt": "2026-12-17T03:24:24.440Z",
+  "ids": [
+   "subcon-ftc-19541"
+  ]
  }
 ]
