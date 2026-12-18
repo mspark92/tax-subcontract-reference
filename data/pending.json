@@ -1272,5 +1272,29 @@
   "ids": [
    "subcon-ftc-19541"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세심판원 결정",
+  "kind": "case",
+  "added": 14,
+  "detectedAt": "2026-12-18T02:35:41.416Z",
+  "ids": [
+   "tax-tt-2105655",
+   "tax-tt-2105657",
+   "tax-tt-2105659",
+   "tax-tt-2105661",
+   "tax-tt-2105511",
+   "tax-tt-2105663",
+   "tax-tt-2105665",
+   "tax-tt-2105513",
+   "tax-tt-2105667",
+   "tax-tt-2105515",
+   "tax-tt-2105669",
+   "tax-tt-2105671",
+   "tax-tt-2105673",
+   "tax-tt-2105675"
+  ]
  }
 ]
