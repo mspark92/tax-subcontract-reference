@@ -1296,5 +1296,40 @@
    "tax-tt-2105673",
    "tax-tt-2105675"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세심판원 결정",
+  "kind": "case",
+  "added": 2,
+  "detectedAt": "2026-12-21T02:27:00.086Z",
+  "ids": [
+   "tax-tt-2105519",
+   "tax-tt-2105689"
+  ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세 판례",
+  "kind": "case",
+  "added": 13,
+  "detectedAt": "2026-12-21T02:27:00.086Z",
+  "ids": [
+   "tax-prec-630353",
+   "tax-prec-630399",
+   "tax-prec-630299",
+   "tax-prec-630231",
+   "tax-prec-630233",
+   "tax-prec-630359",
+   "tax-prec-630401",
+   "tax-prec-630235",
+   "tax-prec-630247",
+   "tax-prec-630249",
+   "tax-prec-630311",
+   "tax-prec-630379",
+   "tax-prec-630265"
+  ]
  }
 ]
