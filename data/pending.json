@@ -1383,5 +1383,20 @@
    "subcon-ftc-19555",
    "subcon-ftc-19557"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세심판원 결정",
+  "kind": "case",
+  "added": 5,
+  "detectedAt": "2026-12-24T03:34:24.747Z",
+  "ids": [
+   "tax-tt-2105899",
+   "tax-tt-2105901",
+   "tax-tt-2105897",
+   "tax-tt-2105903",
+   "tax-tt-2105905"
+  ]
  }
 ]
