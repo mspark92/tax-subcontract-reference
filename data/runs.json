@@ -1,5 +1,19 @@
 [
  {
+  "id": "274f1e60-645a-4e10-a550-f85814ee0a51",
+  "domain": "tax",
+  "startedAt": "2026-12-25T03:16:56.034Z",
+  "completedAt": "2026-12-25T03:18:08.797Z",
+  "status": "blocked",
+  "results": [
+   {
+    "source": "세법 국가법령정보센터",
+    "status": "error",
+    "error": "국가법령정보센터 접속 실패: fetch failed / UND_ERR_CONNECT_TIMEOUT"
+   }
+  ]
+ },
+ {
   "id": "bfb5da16-4cf3-437d-a056-ee32aae3a14b",
   "domain": "subcon",
   "startedAt": "2026-12-24T03:35:27.846Z",
