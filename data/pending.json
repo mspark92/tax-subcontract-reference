@@ -1533,5 +1533,41 @@
    "tax-tt-2106159",
    "tax-tt-2106243"
   ]
+ },
+ {
+  "type": "source",
+  "domain": "tax",
+  "source": "조세심판원 결정",
+  "kind": "case",
+  "added": 15,
+  "detectedAt": "2026-12-31T03:47:30.971Z",
+  "ids": [
+   "tax-tt-2106251",
+   "tax-tt-2106253",
+   "tax-tt-2106255",
+   "tax-tt-2106223",
+   "tax-tt-2106257",
+   "tax-tt-2106259",
+   "tax-tt-2106263",
+   "tax-tt-2106261",
+   "tax-tt-2106227",
+   "tax-tt-2106269",
+   "tax-tt-2106271",
+   "tax-tt-2106281",
+   "tax-tt-2106283",
+   "tax-tt-2106277",
+   "tax-tt-2106267"
+  ]
+ },
+ {
+  "type": "source",
+  "domain": "subcon",
+  "source": "공정거래위원회 의결",
+  "kind": "case",
+  "added": 1,
+  "detectedAt": "2026-12-31T03:47:30.971Z",
+  "ids": [
+   "subcon-ftc-19567"
+  ]
  }
 ]
