@@ -34,7 +34,7 @@
   "articleCount": 142,
   "annexCount": 0,
   "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
-  "lastError": "fetch failed"
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-국세기본법시행령",
@@ -64,7 +64,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-30T03:37:42.636Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283623",
   "sourceHash": "b162485910ec081e9b38de98cc0ce098976368acbac15bf8e2254b0474be648b",
   "hasBody": true,
@@ -101,7 +101,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-30T03:37:42.636Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284607",
   "sourceHash": "9becbe33bd387a2eb3c78bcc0846515976e2b7cc68dd66d830288cf85b32a5e9",
   "hasBody": true,
@@ -144,7 +144,8 @@
   "hasBody": true,
   "articleCount": 121,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-국세징수법시행령",
@@ -174,7 +175,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283487",
   "sourceHash": "2348515b70a1ee804a70780d8d6ad12537afa2f1a0f1cffd67cadb5c0dd2e2e8",
   "hasBody": true,
@@ -210,7 +211,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284983",
   "sourceHash": "405f5f1f38216b04f02469cdf220422370cc4ee548f31b6eb4a83f241de85fe5",
   "hasBody": true,
@@ -246,7 +247,7 @@
   "revisionType": "타법개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=224875",
   "sourceHash": "9396414cd40780f7d3378c8a6af7149f52ddd344ef8a6ce19ca92e8eb278ac20",
   "hasBody": true,
@@ -282,7 +283,7 @@
   "revisionType": "타법개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290733",
   "sourceHash": "6d00a5996e77c2ef9d259fdfa454105e06396f67e0222c37f0bd0592a6c5c4d5",
   "hasBody": true,
@@ -324,7 +325,8 @@
   "hasBody": true,
   "articleCount": 326,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-소득세법시행령",
@@ -397,7 +399,8 @@
   "hasBody": true,
   "articleCount": 195,
   "annexCount": 254,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-법인세법",
@@ -433,7 +436,8 @@
   "hasBody": true,
   "articleCount": 213,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-법인세법시행령",
@@ -506,7 +510,8 @@
   "hasBody": true,
   "articleCount": 131,
   "annexCount": 196,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-부가가치세법",
@@ -542,7 +547,8 @@
   "hasBody": true,
   "articleCount": 85,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-부가가치세법시행령",
@@ -578,7 +584,8 @@
   "hasBody": true,
   "articleCount": 131,
   "annexCount": 1,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-부가가치세법시행규칙",
@@ -608,7 +615,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284995",
   "sourceHash": "7f5f891bede83d9448ccafab762d0ea582af465082155703bda3a7000dae38a7",
   "hasBody": true,
@@ -650,7 +657,8 @@
   "hasBody": true,
   "articleCount": 111,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-상속세및증여세법시행령",
@@ -680,7 +688,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290845",
   "sourceHash": "6a74b349a8e3dd89e52df612d53d5fcfdb6eb66721994f493b3d34641db7a460",
   "hasBody": true,
@@ -716,7 +724,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284609",
   "sourceHash": "09e1ac4b3c39af117ff03c9319a06e08cef5a24706efa789f4bde5f2c9a4b236",
   "hasBody": true,
@@ -758,7 +766,8 @@
   "hasBody": true,
   "articleCount": 458,
   "annexCount": 1,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-조세특례제한법시행령",
@@ -825,7 +834,7 @@
   "revisionType": "타법개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289267",
   "sourceHash": "a8518062504e33fda84597a51acf929f31a54eafca6a4722143c4d47050133e9",
   "hasBody": true,
@@ -867,7 +876,8 @@
   "hasBody": true,
   "articleCount": 30,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-종합부동산세법시행령",
@@ -934,7 +944,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285003",
   "sourceHash": "e0d717c0c79b4d907a785682a75b90732cdd50a21087434a63395b066a220bdf",
   "hasBody": true,
@@ -976,7 +986,8 @@
   "hasBody": true,
   "articleCount": 100,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-국제조세조정에관한법률시행령",
@@ -1006,7 +1017,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283629",
   "sourceHash": "2d17dc091cff44abe9a4d6a8c5f3733d9cfe11d4672b762eb7f69c938ff35e00",
   "hasBody": true,
@@ -1042,7 +1053,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284973",
   "sourceHash": "764124913aabaf48f2c3e04c51a5a8a43181721854e0bc95fd513dafdb22670e",
   "hasBody": true,
@@ -1078,7 +1089,7 @@
   "revisionType": "타법개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280345",
   "sourceHash": "f91e94ca499da681a35f3be568c5c1dc1764e29a5961cd0e641758265037c523",
   "hasBody": true,
@@ -1151,7 +1162,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284605",
   "sourceHash": "90e9199b5ab8690b634fe743f4069284719af10866fa8cdcfa42596cbafb07ec",
   "hasBody": true,
@@ -1187,7 +1198,7 @@
   "revisionType": "타법개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276071",
   "sourceHash": "b834ed063fdd653d8ff1b992d86a0b6039747ca1e660fbbca1cb6e3f691927e7",
   "hasBody": true,
@@ -1266,7 +1277,8 @@
   "hasBody": true,
   "articleCount": 27,
   "annexCount": 1,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-주세법시행령",
@@ -1296,7 +1308,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283483",
   "sourceHash": "29e4043ea5a69cacfdc6e7479896ba0843ce8658ccfa8815507d32eb246d6807",
   "hasBody": true,
@@ -1332,7 +1344,7 @@
   "revisionType": "타법개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276139",
   "sourceHash": "6efa69c05c74e9e9fbe752b61e4382a76f494eca398ebf6347c5ab235c452d7f",
   "hasBody": true,
@@ -1368,7 +1380,7 @@
   "revisionType": "타법개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280881",
   "sourceHash": "e9e25b0cb168b3ca09fd97092b1ce027d4620bb4d45ee7faeb24b200b39dd94f",
   "hasBody": true,
@@ -1404,7 +1416,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=239245",
   "sourceHash": "8420640ac2212d7c7a132c29160d2dc6f05caeffa8921ac612364c9fedcc36c7",
   "hasBody": true,
@@ -1440,7 +1452,7 @@
   "revisionType": "타법개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280901",
   "sourceHash": "5f7d3da88fb82be80bffdd4131bde6bf3779f5b2ddc0cad2cb2c79d93c48b60b",
   "hasBody": true,
@@ -1482,7 +1494,8 @@
   "hasBody": true,
   "articleCount": 14,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-농어촌특별세법시행령",
@@ -1518,7 +1531,8 @@
   "hasBody": true,
   "articleCount": 12,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-교육세법",
@@ -1548,7 +1562,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280369",
   "sourceHash": "ff3845f0ed670c27a4b85c9a224668a4a43922cbce584d77b1a93cbc56765397",
   "hasBody": true,
@@ -1584,7 +1598,7 @@
   "revisionType": "일부개정",
   "ministry": "재정경제부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283617",
   "sourceHash": "871e75fd7fca9a66c2b69c8010f50fdf3d0a19f316a2b8751ee9fbc3e41848b5",
   "hasBody": true,
@@ -1626,7 +1640,8 @@
   "hasBody": true,
   "articleCount": 165,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-지방세기본법시행령",
@@ -1662,7 +1677,8 @@
   "hasBody": true,
   "articleCount": 114,
   "annexCount": 4,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-지방세법",
@@ -1692,7 +1708,7 @@
   "revisionType": "일부개정",
   "ministry": "행정안전부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282559",
   "sourceHash": "1c2ac7f54255a9a4da51142d76753c7bb8715a3e847219f082dd49f4376a8144",
   "hasBody": true,
@@ -1765,7 +1781,7 @@
   "revisionType": "일부개정",
   "ministry": "행정안전부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287031",
   "sourceHash": "79c4f182342969b75066f4db639af863d5427e86fb7bd714860acbd1a4496575",
   "hasBody": true,
@@ -1801,7 +1817,7 @@
   "revisionType": "타법개정",
   "ministry": "행정안전부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290639",
   "sourceHash": "114d000413cba5e084e62f83648e471c1a897d7c9bdc3af8ba70c5c9a82c4ab0",
   "hasBody": true,
@@ -1837,7 +1853,7 @@
   "revisionType": "일부개정",
   "ministry": "행정안전부",
   "collectedAt": "2026-10-19T12:34:21.847Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283265",
   "sourceHash": "9d5a142027268412d098fc011edd4c83fe2decde2ef91ab13d15390cbac13d42",
   "hasBody": true,
@@ -1879,7 +1895,8 @@
   "hasBody": true,
   "articleCount": 267,
   "annexCount": 0,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-지방세특례제한법시행령",
@@ -1952,7 +1969,8 @@
   "hasBody": true,
   "articleCount": 424,
   "annexCount": 1,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-law-관세법시행령",
@@ -2025,7 +2043,8 @@
   "hasBody": true,
   "articleCount": 144,
   "annexCount": 93,
-  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요."
+  "warning": "국가법령정보센터 API 조문·부칙 수집본입니다. 조문별 시행일과 별표·서식은 공식 원문을 확인하세요.",
+  "lastError": "Cannot read properties of undefined (reading 'filter')"
  },
  {
   "id": "tax-rule-감정사무처리규정",
@@ -2085,7 +2104,7 @@
   "edition": "시행 2025-01-01",
   "lawVersion": "2100000250634",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000250634",
   "sourceHash": "18ae2caab877ae018d482a4c1996647817999e024440f8966068b41c02c3ad8d",
   "hasBody": true,
@@ -2118,7 +2137,7 @@
   "edition": "시행 2023-01-02",
   "lawVersion": "2100000217924",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000217924",
   "sourceHash": "512efefaf9517223eced4a0f072ec57f04daff1a855b86249ba9ae344cdbf9f1",
   "hasBody": true,
@@ -2151,7 +2170,7 @@
   "edition": "시행 2025-07-18",
   "lawVersion": "2100000261938",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000261938",
   "sourceHash": "9df7956da6ca2c74b0f9de3a34c9d71a04843552ea19fb1964d4ad0b9ccc23ff",
   "hasBody": true,
@@ -2184,7 +2203,7 @@
   "edition": "시행 2025-07-01",
   "lawVersion": "2100000261068",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000261068",
   "sourceHash": "5c3904dff96e47fbf0a2c9ac4c9f08c28ccdb7fb606d9110088fb4311d786b80",
   "hasBody": true,
@@ -2250,7 +2269,7 @@
   "edition": "시행 2026-02-28",
   "lawVersion": "2100000275418",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275418",
   "sourceHash": "6d7853febea437e91b167353e376c8e5beaaf37d2e5cb8bf5cd1f0b809075a95",
   "hasBody": true,
@@ -2283,7 +2302,7 @@
   "edition": "시행 2026-06-01",
   "lawVersion": "2100000280302",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000280302",
   "sourceHash": "c43cdde1cb67bb0cbd9f6457b806a646de76b89cede8a4f081e49beb0f090a3b",
   "hasBody": true,
@@ -2316,7 +2335,7 @@
   "edition": "시행 2026-05-27",
   "lawVersion": "2100000279856",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000279856",
   "sourceHash": "0b75b4d135d9ba630f81ab16ff4ee155e3a22e4e1cb323f5043f84a521c7691f",
   "hasBody": true,
@@ -2481,7 +2500,7 @@
   "edition": "시행 2025-04-10",
   "lawVersion": "2100000257616",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000257616",
   "sourceHash": "8ed5be8ee839f6bca3740f2c7977c7bcffea68502923d180d1e9c2c799e04160",
   "hasBody": true,
@@ -2514,7 +2533,7 @@
   "edition": "시행 2024-08-01",
   "lawVersion": "2100000244942",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000244942",
   "sourceHash": "8c0763eaa8331d94027ebc3bd307a086b358bc02dd43c32ba44ad68dc6f0f85c",
   "hasBody": true,
@@ -2547,7 +2566,7 @@
   "edition": "시행 2026-02-01",
   "lawVersion": "2100000274206",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000274206",
   "sourceHash": "1e4c4ce62592eb5181d3951e0bc2361541b01c84274785127740b36962b74d95",
   "hasBody": true,
@@ -2580,7 +2599,7 @@
   "edition": "시행 2026-06-19",
   "lawVersion": "2100000280994",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000280994",
   "sourceHash": "97b2ab762e9e57c2c36a72e42ca064a8934125c926ce1b15ae1d44619fe079c0",
   "hasBody": true,
@@ -2613,7 +2632,7 @@
   "edition": "시행 2025-05-01",
   "lawVersion": "2100000258250",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258250",
   "sourceHash": "e1f8962d4686447ce56c5ec9cfa16250d099a0a285021624b8ea53661ae0a8f0",
   "hasBody": true,
@@ -2646,7 +2665,7 @@
   "edition": "시행 2026-06-01",
   "lawVersion": "2100000280350",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000280350",
   "sourceHash": "132edf51ca1b24f8d076aad432c1ca4e023a69163f3a785c851f00ddddfcf7aa",
   "hasBody": true,
@@ -2679,7 +2698,7 @@
   "edition": "시행 2026-06-05",
   "lawVersion": "2100000280318",
   "collectedAt": "2026-10-19T13:01:51.190Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000280318",
   "sourceHash": "c15f1a34c263a2cc7f0755fb327ca120f94809faa16d103bbf0148dcca738102",
   "hasBody": true,
@@ -2712,7 +2731,7 @@
   "edition": "시행 2026-08-03",
   "lawVersion": "2100000283312",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000283312",
   "sourceHash": "b161a4fc9945886b165fe9c4d9be4697cbac913e3eef9a8e0b3059a8be0f66a0",
   "hasBody": true,
@@ -2745,7 +2764,7 @@
   "edition": "시행 2024-12-13",
   "lawVersion": "2100000251062",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000251062",
   "sourceHash": "09ff4807866edbe32e3d8d57d3a3d2154888746373b0803c356d16f87460f498",
   "hasBody": true,
@@ -2811,7 +2830,7 @@
   "edition": "시행 2026-01-01",
   "lawVersion": "2100000272312",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000272312",
   "sourceHash": "6f5b4c83f726c1da79cb5fce126c06bfabed65111438c004a16a36a96360877e",
   "hasBody": true,
@@ -2877,7 +2896,7 @@
   "edition": "시행 2026-07-05",
   "lawVersion": "2100000281776",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000281776",
   "sourceHash": "d94438c24904a0bd71c1d9cb52aa1c860cd3b8a5e3ed2a04146abafe2e5451d4",
   "hasBody": true,
@@ -2910,7 +2929,7 @@
   "edition": "시행 2025-05-01",
   "lawVersion": "2100000258326",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258326",
   "sourceHash": "5176f1b0f7d66371b83eef4a277477764687def6d1eadfa2df7f1249c18d83a2",
   "hasBody": true,
@@ -2943,7 +2962,7 @@
   "edition": "시행 2026-06-01",
   "lawVersion": "2100000279408",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000279408",
   "sourceHash": "662247f4d6642aa129d9ac2d2ae2de10c74f2096eb396a8ca8340bba69294d8f",
   "hasBody": true,
@@ -2976,7 +2995,7 @@
   "edition": "시행 2025-01-01",
   "lawVersion": "2100000252146",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000252146",
   "sourceHash": "9d90231c6476806e3888001fd5c1cab121ade2e1d3d14f69114ab9787a9cce9f",
   "hasBody": true,
@@ -3009,7 +3028,7 @@
   "edition": "시행 2026-04-20",
   "lawVersion": "2100000277992",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000277992",
   "sourceHash": "5dbc8ea67eea5a8b082485d46e413a29144d6fa701b70b94000a38b218dee4b2",
   "hasBody": true,
@@ -3042,7 +3061,7 @@
   "edition": "시행 2024-06-01",
   "lawVersion": "2100000242032",
   "collectedAt": "2026-10-19T14:22:38.274Z",
-  "lastCheckedAt": "2026-12-31T03:47:30.971Z",
+  "lastCheckedAt": "2027-01-01T03:54:53.333Z",
   "sourceSnapshotUrl": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000242032",
   "sourceHash": "b737176ce0e3e25f582d3e33a772e779b6740d0ceb6f409f48fb4f47c6a7e7f1",
   "hasBody": true,
